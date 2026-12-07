@@ -1,557 +1,572 @@
 player,elo,hElo,cElo,gElo
-Jannik Sinner,2296.2,2233.7,2186.5,2100.1
+Jannik Sinner,2296.2,2233.7,2186.4,2100.1
 Carlos Alcaraz,2222.7,2174.0,2124.6,2052.2
-Alexander Zverev,2106.2,2049.2,2054.3,1953.2
-Novak Djokovic,2046.9,1997.8,1953.0,1931.9
-Ben Shelton,1996.8,1959.0,1863.3,1862.6
-Daniil Medvedev,1992.2,1960.8,1896.4,1860.0
-Alex De Minaur,1992.2,1956.0,1885.0,1856.0
-Arthur Fils,1982.5,1922.7,1936.0,1777.5
+Alexander Zverev,2106.2,2049.4,2054.3,1953.3
+Novak Djokovic,2047.1,1998.0,1953.1,1932.0
+Ben Shelton,1996.7,1958.9,1863.1,1862.5
+Alex De Minaur,1991.8,1955.8,1884.9,1855.8
+Daniil Medvedev,1991.7,1960.4,1895.5,1859.7
+Arthur Fils,1982.3,1922.6,1935.9,1777.3
 Taylor Fritz,1972.2,1910.0,1792.5,1892.9
-Jiri Lehecka,1966.6,1921.3,1848.1,1830.3
-Tommy Paul,1963.8,1905.1,1893.2,1805.4
-Casper Ruud,1949.7,1876.8,1950.1,1686.9
-Felix Auger Aliassime,1944.7,1900.8,1857.4,1805.3
-Rafael Jodar,1940.9,1874.3,1926.0,1699.7
-Lorenzo Musetti,1936.3,1884.5,1883.8,1781.6
-Valentin Vacherot,1925.5,1881.7,1791.9,1616.7
-Frances Tiafoe,1921.9,1871.7,1829.4,1819.8
-Stefanos Tsitsipas,1902.0,1856.4,1898.2,1711.7
-Learner Tien,1900.7,1857.3,1801.2,1691.1
-Hubert Hurkacz,1893.9,1842.4,1809.1,1766.3
-Alexander Bublik,1892.3,1839.7,1825.2,1814.8
-Brandon Nakashima,1883.8,1837.7,1757.3,1769.6
-Alex Michelsen,1881.1,1848.9,1722.4,1728.0
-Alejandro Davidovich Fokina,1872.9,1831.3,1749.6,1730.2
-Jakub Mensik,1871.2,1828.6,1831.1,1685.8
-Daniel Merida Aguilar,1858.7,1797.2,1797.1,1625.7
-Francisco Cerundolo,1858.4,1802.9,1832.0,1722.6
-Karen Khachanov,1857.1,1811.0,1801.7,1743.4
-Alexander Blockx,1856.9,1767.5,1832.7,1664.6
-Andrey Rublev,1849.3,1795.5,1855.4,1739.6
-Matteo Berrettini,1847.2,1804.2,1797.9,1749.6
-Nuno Borges,1840.6,1793.4,1758.2,1692.6
-Arthur Gea,1840.1,1825.0,1642.8,1655.4
-Joao Fonseca,1836.9,1823.6,1756.0,1667.1
-Flavio Cobolli,1828.4,1750.5,1818.1,1744.0
-Dylan Dietrich,1822.3,1790.7,1650.0,1611.2
-Cameron Norrie,1817.9,1774.5,1782.2,1694.2
-Luca Van Assche,1813.5,1771.8,1747.0,1603.1
-Ugo Humbert,1812.9,1783.7,1704.7,1728.2
-Roman Safiullin,1810.1,1749.9,1784.3,1723.9
-Tallon Griekspoor,1806.4,1783.8,1734.3,1709.1
-Denis Shapovalov,1804.4,1791.9,1692.9,1636.9
-Tomas Machac,1803.2,1761.7,1751.4,1674.5
-Jan Lennard Struff,1801.7,1738.4,1715.0,1719.9
-Botic Van De Zandschulp,1801.0,1768.0,1710.5,1622.2
-Raphael Collignon,1800.3,1738.2,1774.2,1638.3
+Jiri Lehecka,1966.2,1921.1,1847.9,1830.1
+Tommy Paul,1963.8,1905.1,1893.1,1805.3
+Casper Ruud,1950.1,1877.3,1950.3,1687.1
+Felix Auger Aliassime,1944.4,1900.6,1857.1,1805.2
+Rafael Jodar,1941.0,1874.7,1926.0,1699.8
+Lorenzo Musetti,1936.0,1884.2,1883.7,1781.5
+Valentin Vacherot,1925.3,1881.6,1791.9,1616.6
+Frances Tiafoe,1921.9,1871.7,1829.3,1819.7
+Learner Tien,1900.7,1857.3,1801.1,1691.0
+Hubert Hurkacz,1893.5,1842.0,1808.4,1766.1
+Alexander Bublik,1892.2,1839.7,1825.2,1814.7
+Brandon Nakashima,1883.1,1837.3,1756.9,1769.3
+Alex Michelsen,1882.1,1849.9,1723.0,1728.5
+Jakub Mensik,1871.5,1829.0,1831.1,1686.0
+Alejandro Davidovich Fokina,1867.5,1826.0,1744.4,1725.0
+Daniel Merida Aguilar,1858.4,1797.1,1796.8,1625.6
+Francisco Cerundolo,1858.3,1802.6,1831.8,1722.6
+Karen Khachanov,1857.0,1810.9,1801.6,1743.3
+Alexander Blockx,1856.7,1767.5,1832.6,1664.5
+Andrey Rublev,1849.2,1795.4,1855.3,1739.6
+Nuno Borges,1840.5,1793.2,1758.1,1692.5
+Matteo Berrettini,1839.2,1800.1,1786.0,1745.6
+Arthur Gea,1838.0,1821.7,1641.7,1654.3
+Joao Fonseca,1836.5,1823.4,1755.2,1667.0
+Flavio Cobolli,1828.1,1750.3,1817.9,1743.9
+Dylan Dietrich,1826.5,1795.3,1652.4,1613.3
+Cameron Norrie,1817.0,1773.8,1781.7,1693.7
+Luca Van Assche,1813.7,1772.2,1746.7,1603.3
+Ugo Humbert,1812.3,1783.2,1704.3,1727.9
+Roman Safiullin,1811.5,1750.6,1786.2,1724.6
+Tallon Griekspoor,1806.4,1783.7,1734.2,1709.0
+Denis Shapovalov,1804.3,1791.7,1692.9,1636.8
+Stefanos Tsitsipas,1801.7,1756.2,1798.0,1650.9
+Jan Lennard Struff,1801.6,1738.3,1715.0,1719.9
+Tomas Machac,1801.0,1760.6,1750.3,1673.4
+Botic Van De Zandschulp,1800.7,1767.6,1710.4,1622.1
+Raphael Collignon,1800.1,1738.1,1774.2,1638.2
 Gael Monfils,1796.3,1771.3,1681.4,1648.3
 Eliot Spizzirri,1796.0,1764.9,1584.1,1630.0
-Ethan Quinn,1795.2,1764.3,1683.7,1696.3
-Alejandro Tabilo,1793.9,1746.2,1747.9,1649.7
-Thanasi Kokkinakis,1793.8,1764.6,1722.7,1581.6
-Luciano Darderi,1792.8,1694.6,1818.3,1600.5
-Alex Molcan,1790.5,1723.0,1731.8,1655.1
-Quentin Halys,1789.3,1729.4,1758.2,1647.6
-Holger Rune,1788.7,1752.6,1744.6,1644.4
-Ignacio Buse,1786.2,1717.5,1751.9,1620.2
-Thiago Agustin Tirante,1783.5,1711.7,1746.4,1572.9
-Toby Samuel,1782.8,1754.0,1654.2,1595.6
-Sebastian Korda,1782.8,1739.2,1644.5,1653.6
-Zizou Bergs,1781.9,1728.0,1679.5,1706.9
-Arthur Fery,1781.7,1715.9,1601.0,1706.6
-Juan Manuel Cerundolo,1780.7,1704.2,1759.5,1559.6
-Rinky Hijikata,1774.6,1724.6,1590.7,1674.5
-Jaume Munar,1774.2,1743.9,1701.1,1633.3
-Terence Atmane,1773.1,1741.3,1662.7,1574.5
-Jack Draper,1772.5,1729.3,1671.7,1679.1
-Mariano Navone,1771.1,1683.3,1761.5,1533.9
-Titouan Droguet,1770.3,1716.2,1727.7,1642.1
-Yannick Hanfmann,1767.6,1705.1,1738.9,1640.3
-Soon Woo Kwon,1767.1,1722.5,1636.7,1653.2
-Pablo Carreno Busta,1765.8,1709.7,1740.0,1585.8
-Kamil Majchrzak,1764.6,1704.9,1705.4,1728.4
-Arthur Rinderknech,1760.7,1723.5,1697.0,1659.4
-Marin Cilic,1759.7,1716.2,1680.8,1727.6
-Jenson Brooksby,1754.9,1721.1,1637.7,1682.6
-Tomas Martin Etcheverry,1754.7,1704.4,1736.1,1537.8
-Fabian Marozsan,1753.1,1707.2,1700.0,1638.1
-Dino Prizmic,1750.2,1670.2,1752.3,1573.7
-Nishesh Basavareddy,1748.7,1708.0,1647.9,1557.7
-Reilly Opelka,1748.4,1733.1,1643.8,1634.3
-Marton Fucsovics,1745.5,1699.1,1680.8,1691.6
-Hamad Medjedovic,1743.5,1649.0,1767.8,1599.3
-Benjamin Bonzi,1734.7,1688.3,1614.5,1656.6
-Otto Virtanen,1732.8,1702.0,1575.3,1709.2
-Alexei Popyrin,1730.0,1673.1,1721.0,1574.5
-Matteo Arnaldi,1729.8,1652.2,1767.8,1565.4
-Facundo Diaz Acosta,1728.8,1564.8,1722.8,1489.1
-Jerome Kym,1728.2,1704.6,1633.7,1603.9
-Mattia Bellucci,1725.2,1680.4,1612.3,1659.0
-Adolfo Daniel Vallejo,1724.8,1646.4,1694.0,1551.2
-Clement Chidekh,1722.7,1703.5,1468.0,1595.5
-Corentin Moutet,1721.8,1699.7,1680.6,1621.4
-Daniel Altmaier,1720.5,1654.0,1690.6,1590.7
-Grigor Dimitrov,1719.0,1693.4,1636.8,1661.6
-Jaime Faria,1715.7,1631.6,1705.5,1664.7
-Adrian Mannarino,1715.3,1682.2,1508.7,1667.8
-Coleman Wong,1715.2,1688.6,1523.3,1513.3
-Lloyd Harris,1711.4,1676.6,1589.2,1631.0
-Francesco Passaro,1711.2,1676.9,1662.2,1512.0
-Kyrian Jacquet,1710.4,1676.4,1601.4,1672.7
-Bu Yunchaokete,1710.4,1665.9,1609.1,1605.4
-Camilo Ugo Carabelli,1710.1,1589.1,1720.5,1456.7
-Lorenzo Sonego,1709.3,1678.2,1623.0,1637.8
-Laslo Djere,1708.9,1653.2,1703.6,1572.0
-Miomir Kecmanovic,1708.0,1654.9,1692.0,1607.7
-Jacob Fearnley,1707.1,1655.1,1651.8,1669.5
-Kei Nishikori,1705.2,1666.3,1605.1,1586.8
-Dalibor Svrcina,1705.0,1681.7,1603.5,1507.4
-Thiago Seyboth Wild,1702.0,1598.8,1695.0,1563.1
-Sebastian Baez,1699.9,1642.2,1698.2,1507.7
-Roberto Bautista Agut,1697.1,1666.7,1638.1,1645.8
-Emilio Nava,1697.0,1619.1,1682.4,1538.8
-Nikoloz Basilashvili,1696.7,1660.5,1613.9,1605.6
-Rei Sakamoto,1694.9,1664.5,1561.3,1551.6
-Gabriel Diallo,1693.5,1651.3,1617.8,1627.9
-Leandro Riedi,1693.2,1675.3,1598.7,1625.8
-Martin Damm,1691.8,1647.2,1528.1,1635.4
-Jan Choinski,1688.2,1546.7,1683.0,1551.4
-Andrea Vavassori,1688.1,1655.1,1642.3,1538.1
-Michael Zheng,1688.1,1644.4,1572.7,1628.0
-Roman Andres Burruchaga,1685.5,1506.6,1691.6,1531.6
-Zsombor Piros,1683.9,1648.1,1654.2,1561.9
-Matej Dodig,1683.0,1549.1,1670.8,1540.6
-Zachary Svajda,1682.2,1636.8,1571.1,1653.6
-Yibing Wu,1680.2,1669.3,1638.9,1469.5
-Jan Kumstat,1678.1,1567.8,1693.4,1539.0
-Borna Gojo,1672.9,1643.7,1636.9,1479.7
-Christopher Oconnell,1672.3,1644.7,1568.7,1616.3
-Cristian Garin,1669.2,1585.5,1657.6,1618.4
-Oliver Tarvet,1666.5,1621.0,1583.3,1634.5
-Jesper De Jong,1664.5,1584.6,1658.2,1528.9
-Marcos Giron,1661.7,1625.7,1575.7,1611.2
-Ilia Simakin,1660.0,1655.0,1408.0,1530.0
-Juncheng Shang,1657.7,1600.4,1596.2,1606.7
-Vit Kopriva,1657.5,1593.2,1648.8,1555.4
-Adam Walton,1657.2,1604.7,1520.1,1591.4
-Chris Rodesch,1656.4,1662.6,1557.4,1560.1
-Jurij Rodionov,1655.7,1613.7,1603.7,1591.3
-Marco Trungelliti,1649.9,1544.5,1631.7,1480.9
-Alexander Shevchenko,1648.8,1608.5,1625.3,1449.0
-Patrick Kypson,1648.3,1615.1,1558.6,1517.5
-Stan Wawrinka,1647.3,1628.2,1590.3,1567.8
-James Duckworth,1646.8,1603.7,1582.0,1557.8
-Pablo Llamas Ruiz,1646.8,1573.4,1665.9,1524.4
-Sebastian Ofner,1646.5,1584.2,1632.9,1600.8
-Damir Dzumhur,1643.8,1597.8,1613.0,1542.9
-Pavel Kotov,1643.5,1642.4,1543.0,1525.8
-Max Purcell,1643.2,1586.9,1509.6,1615.7
-Giovanni Mpetshi Perricard,1640.4,1581.6,1624.1,1593.7
-Kilian Feldbausch,1639.7,1573.3,1591.1,1519.9
-David Goffin,1637.6,1602.7,1623.7,1618.5
-Yosuke Watanuki,1636.9,1615.6,1527.8,1585.4
-Mark Lajal,1634.3,1606.7,1507.7,1530.8
-Aleksandar Kovacevic,1634.0,1600.2,1562.0,1465.3
-Liam Draxl,1633.3,1603.2,1519.6,1462.0
-Harold Mayot,1632.6,1609.3,1548.2,1531.1
-Federico Cina,1629.5,1594.1,1569.7,1512.4
-Hugo Gaston,1629.5,1593.0,1600.8,1557.3
-Andrea Guerrieri,1628.7,1585.1,1548.1,1540.3
-Sho Shimabukuro,1626.7,1569.9,1486.9,1610.4
-Sascha Gueymard Wayenburg,1626.2,1605.7,1500.9,1477.5
-Hugo Dellien,1619.3,1477.2,1610.7,1462.2
-Martin Landaluce,1615.9,1563.6,1593.9,1556.6
-Aleksandar Vukic,1614.6,1584.7,1507.8,1554.4
-Luka Mikrut,1611.9,1462.7,1638.9,1469.7
-Moise Kouame,1610.5,1578.9,1425.7,1505.3
-Alexandre Muller,1609.5,1583.2,1585.1,1482.3
-Joao Lucas Reis Da Silva,1607.7,1420.3,1598.4,1467.5
-Nicolas Jarry,1605.5,1552.2,1593.7,1613.8
-Gustavo Heide,1601.5,1490.9,1595.2,1470.3
-Dusan Lajovic,1600.7,1537.7,1583.9,1499.0
-Pedro Martinez,1600.5,1587.1,1555.4,1457.4
-Tom Gentzsch,1599.7,1535.1,1579.4,1497.0
-Clement Tabur,1598.2,1569.0,1537.5,1528.7
-Valentin Royer,1597.2,1544.1,1586.2,1555.7
-Alexander Ritschard,1597.2,1495.3,1622.7,1503.9
-Tristan Boyer,1595.7,1541.6,1573.5,1499.9
-Nicolai Budkov Kjaer,1593.6,1554.7,1544.3,1509.1
-Inaki Montes De La Torre,1592.7,1568.3,1494.6,1496.3
-Henrique Rocha,1589.6,1584.4,1557.7,1454.9
-Jay Dylan Hara Friend,1584.6,1553.1,1397.2,1492.3
-Sebastian Gorzny,1583.7,1554.9,1401.8,1491.8
-Pierre Hugues Herbert,1579.6,1560.3,1501.9,1538.1
-Dominic Stricker,1578.6,1534.7,1542.4,1552.8
-Vilius Gaubas,1578.4,1542.1,1532.6,1576.9
-Mika Brunold,1578.3,1529.9,1537.5,1489.2
-Lukas Neumayer,1578.2,1487.2,1554.8,1420.6
-Michael Mmoh,1578.1,1554.0,1490.8,1470.4
-Taro Daniel,1577.3,1515.2,1566.3,1486.3
-Luca Nardi,1576.7,1560.5,1521.6,1428.5
-Zhizhen Zhang,1575.9,1539.9,1580.3,1571.4
-Juan Manuel La Serna,1574.3,1427.6,1562.9,1487.1
-Matheus Pucinelli De Almeida,1573.9,1349.7,1572.6,1487.8
-Stefanos Sakellaridis,1573.0,1546.1,1544.5,1529.2
-Billy Harris,1572.8,1532.4,1395.4,1572.3
-Marat Sharipov,1572.7,1555.2,1469.7,1486.4
-J J Wolf,1572.1,1542.3,1498.5,1521.7
-Jack Pinnington Jones,1572.0,1546.3,1440.7,1533.0
-Filip Misolic,1571.8,1459.7,1621.1,1523.6
-Tristan Schoolkate,1571.3,1541.9,1470.0,1548.4
-Marvin Moeller,1571.2,1487.3,1553.4,1535.6
-Andres Andrade,1570.4,1545.5,1497.8,1463.9
-Andrea Pellegrino,1569.0,1384.5,1555.1,1409.4
-Marco Cecchinato,1568.7,1451.9,1545.9,1425.4
-Felix Balshaw,1568.0,1523.9,1518.1,1484.0
-Francisco Comesana,1565.6,1550.1,1547.8,1474.0
-Nikolas Sanchez Izquierdo,1562.2,1323.0,1547.2,1455.6
-Roberto Carballes Baena,1561.9,1536.1,1555.2,1474.5
-Darwin Blanch,1561.0,1524.1,1498.3,1494.3
-Mackenzie Mcdonald,1560.1,1554.6,1435.4,1524.5
-Ilya Ivashka,1560.1,1535.3,1567.7,1527.5
-Mikhail Kukushkin,1559.0,1533.7,1522.0,1514.0
-Nicolas Moreno De Alboran,1556.6,1548.0,1517.6,1461.8
-Michele Ribecai,1556.2,1508.7,1487.5,1478.1
-Gabriel Debru,1555.5,1506.4,1501.7,1477.8
-Elmer Moller,1553.6,1438.3,1545.1,1505.9
-Abedallah Shelbayh,1552.9,1531.6,1367.4,1502.6
-Mees Rottgering,1551.0,1516.2,1480.3,1491.3
-Guy Den Ouden,1550.2,1350.0,1553.6,1417.9
-Guido Ivan Justo,1549.6,1356.0,1536.3,1474.8
-Bernard Tomic,1543.9,1513.6,1454.9,1525.0
-Edas Butvilas,1542.0,1510.5,1459.8,1427.1
-Kimmer Coppejans,1540.7,1482.8,1505.5,1465.3
-Marc Andrea Huesler,1539.7,1507.4,1520.1,1475.0
-Maxim Mrva,1537.1,1522.6,1495.2,1518.5
-George Loffhagen,1536.5,1526.0,1343.4,1450.5
-Vitaliy Sachko,1536.5,1455.4,1516.6,1408.2
-Thiago Monteiro,1535.8,1516.7,1516.5,1454.7
-Nicolas Mejia,1535.4,1458.2,1535.9,1541.1
-Aidan Mayo,1534.7,1512.6,1390.1,1473.6
-Stefano Travaglia,1533.8,1519.8,1482.5,1443.3
-Daniil Glinka,1533.5,1510.0,1458.5,1419.3
-Dane Sweeny,1530.9,1490.4,1322.4,1489.4
-Alex Bolt,1528.8,1490.6,1388.4,1527.2
-Felipe Meligeni Alves,1528.4,1418.3,1532.0,1498.5
-Max Basing,1527.8,1475.9,1373.9,1548.7
+Ethan Quinn,1795.2,1764.3,1683.7,1696.4
+Alejandro Tabilo,1794.0,1746.3,1747.8,1649.7
+Thanasi Kokkinakis,1793.9,1764.7,1723.1,1581.7
+Luciano Darderi,1792.5,1694.0,1818.2,1600.4
+Alex Molcan,1791.0,1723.3,1732.6,1655.4
+Quentin Halys,1789.7,1730.2,1758.4,1647.8
+Holger Rune,1788.0,1751.7,1744.2,1644.0
+Ignacio Buse,1786.1,1717.4,1751.5,1620.1
+Thiago Agustin Tirante,1784.3,1713.5,1746.4,1573.3
+Arthur Fery,1782.1,1716.3,1602.6,1706.7
+Zizou Bergs,1781.7,1727.8,1679.9,1706.8
+Juan Manuel Cerundolo,1780.6,1704.3,1759.2,1559.5
+Toby Samuel,1778.6,1750.2,1657.5,1593.5
+Jaume Munar,1774.9,1744.2,1701.4,1633.7
+Rinky Hijikata,1773.6,1723.8,1589.7,1674.0
+Jack Draper,1772.4,1729.2,1671.7,1679.0
+Titouan Droguet,1770.8,1716.5,1727.9,1642.4
+Mariano Navone,1770.2,1683.0,1760.7,1533.5
+Yannick Hanfmann,1767.9,1705.3,1739.4,1640.4
+Pablo Carreno Busta,1767.2,1711.6,1740.7,1586.5
+Soon Woo Kwon,1767.0,1722.3,1636.6,1653.1
+Mattia Bellucci,1765.7,1724.7,1632.2,1679.2
+Kamil Majchrzak,1765.3,1705.6,1705.7,1728.8
+Arthur Rinderknech,1761.6,1724.6,1697.1,1659.9
+Terence Atmane,1758.7,1726.3,1655.5,1567.3
+Tomas Martin Etcheverry,1755.9,1706.3,1736.7,1538.4
+Jenson Brooksby,1755.4,1721.7,1637.9,1682.8
+Marin Cilic,1752.7,1708.6,1677.3,1724.1
+Fabian Marozsan,1752.0,1705.6,1699.4,1637.6
+Dino Prizmic,1749.8,1670.0,1751.6,1573.5
+Reilly Opelka,1748.4,1733.1,1643.7,1634.3
+Nishesh Basavareddy,1748.4,1707.6,1647.8,1557.6
+Marton Fucsovics,1745.1,1699.0,1680.2,1691.4
+Hamad Medjedovic,1743.4,1648.9,1767.7,1599.3
+Lloyd Harris,1739.6,1705.7,1603.3,1645.0
+Benjamin Bonzi,1735.3,1688.7,1614.8,1656.9
+Sebastian Korda,1732.8,1689.2,1616.4,1616.4
+Otto Virtanen,1731.5,1700.5,1574.1,1708.5
+Alexei Popyrin,1729.5,1672.6,1720.2,1574.2
+Matteo Arnaldi,1729.0,1652.0,1766.7,1565.0
+Bu Yunchaokete,1728.4,1687.2,1618.1,1614.4
+Jerome Kym,1727.7,1704.3,1632.5,1603.7
+Adolfo Daniel Vallejo,1724.4,1646.1,1693.8,1551.0
+Corentin Moutet,1722.1,1700.1,1680.7,1621.5
+Daniel Altmaier,1720.3,1653.9,1690.3,1590.6
+Clement Chidekh,1719.4,1699.5,1468.9,1593.9
+Grigor Dimitrov,1718.7,1693.2,1636.7,1661.5
+Jaime Faria,1716.2,1631.5,1707.0,1665.0
+Adrian Mannarino,1715.7,1682.9,1508.9,1668.0
+Jacob Fearnley,1715.5,1664.5,1656.0,1673.7
+Facundo Diaz Acosta,1715.4,1548.3,1716.7,1482.3
+Coleman Wong,1715.1,1688.1,1523.8,1513.3
+Francesco Passaro,1711.3,1676.5,1662.3,1512.1
+Lorenzo Sonego,1710.5,1679.7,1623.6,1638.4
+Camilo Ugo Carabelli,1709.9,1589.1,1720.2,1456.6
+Laslo Djere,1709.4,1653.7,1704.3,1572.2
+Kyrian Jacquet,1706.6,1671.7,1601.1,1670.7
+Kei Nishikori,1704.9,1665.9,1605.0,1586.6
+Thiago Seyboth Wild,1702.1,1598.9,1695.2,1563.1
+Leandro Riedi,1700.3,1683.1,1601.3,1629.4
+Sebastian Baez,1699.6,1642.1,1697.9,1507.6
+Roberto Bautista Agut,1696.7,1666.5,1637.5,1645.6
+Dalibor Svrcina,1696.6,1672.6,1599.8,1503.2
+Emilio Nava,1696.4,1618.8,1681.9,1538.6
+Nikoloz Basilashvili,1696.3,1660.0,1613.7,1605.4
+Miomir Kecmanovic,1696.2,1642.3,1686.1,1601.8
+Rei Sakamoto,1694.3,1663.6,1560.8,1551.3
+Gabriel Diallo,1693.4,1650.9,1618.3,1627.8
+Martin Damm,1690.6,1646.1,1528.7,1634.7
+Jan Choinski,1687.7,1546.5,1682.2,1551.2
+Andrea Vavassori,1687.1,1654.5,1641.3,1537.6
+Roman Andres Burruchaga,1685.4,1506.5,1691.4,1531.6
+Matej Dodig,1684.6,1549.9,1672.5,1541.4
+Zsombor Piros,1683.2,1646.7,1653.8,1561.6
+Zachary Svajda,1682.0,1636.5,1571.0,1653.5
+Jan Kumstat,1680.1,1570.2,1693.7,1540.0
+Yibing Wu,1679.8,1669.2,1637.8,1469.3
+Borna Gojo,1673.2,1643.6,1637.0,1479.8
+Oliver Tarvet,1672.8,1631.1,1586.4,1637.6
+Cristian Garin,1668.4,1585.1,1657.1,1618.1
+Christopher Oconnell,1665.3,1634.6,1565.2,1612.8
+Jesper De Jong,1664.3,1584.7,1657.7,1528.8
+Michael Zheng,1662.1,1618.5,1559.5,1615.0
+Alexander Shevchenko,1661.5,1622.7,1631.6,1455.4
+Marcos Giron,1661.3,1625.4,1574.9,1611.0
+Juncheng Shang,1659.8,1602.6,1597.2,1607.7
+Liam Draxl,1656.1,1626.2,1530.9,1473.4
+Jurij Rodionov,1655.8,1613.7,1604.1,1591.4
+Yosuke Watanuki,1652.2,1629.4,1535.8,1593.0
+Vit Kopriva,1651.6,1588.4,1646.0,1552.4
+Marco Trungelliti,1649.8,1544.4,1631.6,1480.8
+Patrick Kypson,1647.8,1614.8,1557.9,1517.2
+Stan Wawrinka,1647.7,1629.0,1590.5,1568.0
+Pablo Llamas Ruiz,1647.6,1573.4,1667.5,1524.8
+Sebastian Ofner,1647.3,1585.3,1634.1,1601.2
+Chris Rodesch,1645.3,1646.2,1551.9,1554.6
+Martin Landaluce,1644.7,1600.1,1608.1,1571.0
+Max Purcell,1644.4,1588.2,1510.2,1616.3
+Damir Dzumhur,1643.7,1597.9,1613.1,1542.8
+Adam Walton,1643.1,1591.3,1513.0,1584.4
+Mark Lajal,1642.9,1616.0,1512.1,1535.1
+Ilia Simakin,1642.5,1635.1,1398.2,1521.3
+Giovanni Mpetshi Perricard,1640.1,1581.3,1623.9,1593.6
+David Goffin,1637.4,1602.6,1623.9,1618.4
+James Duckworth,1637.4,1593.8,1577.3,1553.0
+Aleksandar Kovacevic,1633.4,1599.7,1561.6,1465.0
+Pavel Kotov,1632.8,1628.2,1537.7,1520.4
+Harold Mayot,1632.0,1608.4,1547.8,1530.8
+Federico Cina,1631.4,1596.9,1570.0,1513.3
+Andrea Guerrieri,1629.0,1585.6,1550.1,1540.5
+Hugo Gaston,1628.8,1592.1,1599.9,1556.9
+Sho Shimabukuro,1626.5,1569.4,1486.9,1610.3
+Kilian Feldbausch,1626.3,1568.2,1584.2,1513.2
+Sascha Gueymard Wayenburg,1626.2,1605.8,1500.0,1477.5
+Hugo Dellien,1620.5,1477.6,1611.7,1462.8
+Mees Rottgering,1615.4,1583.3,1512.5,1523.5
+Aleksandar Vukic,1613.6,1583.5,1507.2,1553.9
+Luka Mikrut,1612.5,1462.9,1639.2,1470.0
+Nicolas Jarry,1610.7,1554.8,1599.8,1616.4
+Joao Lucas Reis Da Silva,1609.9,1421.3,1600.6,1468.6
+Moise Kouame,1603.5,1570.7,1422.2,1501.8
+Gustavo Heide,1601.9,1491.0,1595.5,1470.5
+Dusan Lajovic,1600.9,1537.7,1584.1,1499.1
+Pedro Martinez,1600.1,1587.0,1554.9,1457.2
+Clement Tabur,1599.2,1570.6,1538.0,1529.2
+Alexandre Muller,1598.3,1569.0,1579.4,1476.7
+Tom Gentzsch,1598.1,1534.3,1576.2,1496.3
+Alexander Ritschard,1597.6,1495.5,1622.8,1504.2
+Tristan Boyer,1597.2,1543.3,1574.7,1500.7
+Valentin Royer,1596.7,1543.6,1585.9,1555.4
+Inaki Montes De La Torre,1590.9,1566.6,1492.6,1495.5
+Lukas Neumayer,1590.9,1493.6,1568.2,1427.0
+Nicolai Budkov Kjaer,1590.3,1550.8,1541.3,1507.5
+Jay Dylan Hara Friend,1585.7,1553.8,1397.7,1492.8
+Henrique Rocha,1584.6,1579.5,1555.0,1452.4
+Sebastian Gorzny,1584.2,1555.4,1402.1,1492.1
+Filip Misolic,1581.4,1495.0,1626.5,1528.4
+Dominic Stricker,1579.8,1535.3,1543.8,1553.4
+Pierre Hugues Herbert,1579.3,1560.0,1501.7,1537.9
+Mika Brunold,1578.3,1529.6,1537.6,1489.1
+Vilius Gaubas,1578.2,1541.4,1532.4,1576.8
+Michael Mmoh,1577.8,1553.6,1490.6,1470.2
+Taro Daniel,1577.7,1515.8,1566.5,1486.5
+Zhizhen Zhang,1576.4,1539.8,1580.5,1571.6
+Juan Manuel La Serna,1575.3,1428.1,1563.8,1487.7
+Matheus Pucinelli De Almeida,1574.5,1352.0,1573.1,1488.1
+J J Wolf,1573.5,1544.1,1498.9,1522.3
+Billy Harris,1572.3,1531.3,1400.5,1572.0
+Jack Pinnington Jones,1571.3,1545.6,1441.0,1532.7
+Marvin Moeller,1570.9,1487.1,1552.8,1535.4
+Darwin Blanch,1570.7,1535.4,1502.7,1499.2
+Andres Andrade,1570.0,1545.5,1496.2,1463.7
+Luca Nardi,1569.0,1551.5,1518.2,1424.6
+Andrea Pellegrino,1568.4,1384.2,1554.4,1409.1
+Marco Cecchinato,1567.9,1451.5,1543.5,1425.0
+Felix Balshaw,1567.2,1522.7,1517.7,1483.6
+Francisco Comesana,1565.7,1550.3,1547.7,1474.0
+Tristan Schoolkate,1562.8,1533.4,1466.1,1544.2
+Roberto Carballes Baena,1562.1,1536.7,1555.2,1474.6
+Nikolas Sanchez Izquierdo,1562.0,1322.9,1546.9,1455.5
+Ilya Ivashka,1561.6,1536.6,1568.4,1528.2
+Michele Ribecai,1559.9,1510.6,1498.4,1480.0
+Mackenzie Mcdonald,1559.8,1554.8,1435.2,1524.3
+Nicolas Moreno De Alboran,1556.5,1548.0,1517.6,1461.8
+Gabriel Debru,1555.7,1506.5,1501.8,1477.9
+Elmer Moller,1554.2,1438.5,1545.8,1506.2
+Abedallah Shelbayh,1552.5,1531.1,1367.2,1502.4
+Mikhail Kukushkin,1551.6,1529.3,1512.3,1510.3
+Dane Sweeny,1551.1,1512.1,1332.4,1499.5
+Guido Ivan Justo,1550.4,1356.4,1537.1,1475.2
+Guy Den Ouden,1550.2,1350.0,1553.5,1417.9
+Bernard Tomic,1547.1,1517.0,1456.8,1526.6
+Marat Sharipov,1545.1,1524.9,1456.0,1472.6
+Kimmer Coppejans,1544.3,1485.0,1509.8,1467.1
+Edas Butvilas,1542.3,1510.7,1460.2,1427.3
+Shintaro Mochizuki,1540.7,1478.3,1467.5,1600.8
+Valerio Aboian,1540.5,1330.1,1525.4,1470.2
+Vitaliy Sachko,1540.2,1457.0,1520.8,1410.1
+Svyatoslav Gulin,1539.8,1500.6,1483.1,1469.9
+Marc Andrea Huesler,1539.7,1507.4,1520.2,1475.0
+Federico Agustin Gomez,1539.0,1496.7,1500.5,1445.5
+George Loffhagen,1537.4,1527.0,1341.5,1451.0
+Thiago Monteiro,1535.8,1516.7,1516.6,1454.7
+Thomas Faurel,1535.7,1530.1,1427.6,1467.9
+Maxim Mrva,1534.7,1521.5,1492.0,1517.3
+Aidan Mayo,1534.7,1512.7,1390.1,1473.5
+Stefanos Sakellaridis,1534.4,1503.7,1525.1,1509.9
+Nicolas Mejia,1533.7,1456.8,1535.0,1540.2
+Stefano Travaglia,1533.6,1519.2,1482.5,1443.2
+Daniil Glinka,1533.6,1510.2,1458.9,1419.3
+Alex Bolt,1529.8,1491.7,1389.3,1527.7
+Max Basing,1528.8,1476.2,1374.4,1549.2
+Max Alcala Gurri,1527.3,1355.3,1507.3,1463.6
 Carlos Taberner,1527.2,1376.0,1535.9,1391.8
-Max Alcala Gurri,1526.0,1354.7,1506.2,1463.0
-Tomas Barrios Vera,1524.7,1509.8,1492.4,1516.7
-Rodrigo Pacheco Mendez,1524.3,1519.2,1448.7,1462.1
-Matteo Martineau,1523.1,1514.8,1377.5,1443.8
-Alexis Galarneau,1520.8,1473.4,1448.7,1530.5
-Sumit Nagal,1520.0,1460.7,1516.9,1392.5
-Timofey Skatov,1519.2,1464.8,1508.0,1501.0
-Juan Carlos Prado Angelo,1517.0,1414.3,1508.7,1442.5
-Lautaro Midon,1516.7,1454.3,1503.4,1425.4
-Daniel Milavsky,1516.4,1487.1,1351.4,1484.0
-Philip Henning,1514.8,1495.9,1411.7,1507.4
-August Holmgren,1514.6,1481.1,1467.1,1523.0
-Igor Ribeiro Marcondes,1513.3,1447.3,1510.8,1426.1
-Henry Searle,1512.7,1425.9,1382.9,1589.8
-Alejandro Moro Canas,1512.5,1486.5,1483.6,1498.7
-Daniel Rincon,1512.4,1488.7,1477.4,1366.5
-Shintaro Mochizuki,1511.0,1448.0,1450.6,1586.0
-Matthew William Donald,1510.7,1426.1,1471.0,1455.4
-Francesco Maestrelli,1507.8,1492.3,1447.6,1368.0
-Gonzalo Bueno,1507.7,1361.8,1496.0,1421.8
-Yi Zhou,1506.7,1479.4,1324.2,1499.5
-Andre Ilagan,1506.6,1478.8,1363.3,1440.6
-Carlo Alberto Caniato,1505.8,1426.1,1478.0,1452.9
-Ugo Blanchet,1504.3,1493.4,1431.5,1395.9
-Liam Broady,1504.2,1477.1,1445.5,1474.2
-Diego Dedura Palomero,1503.7,1382.7,1509.4,1414.7
-Timo Legout,1503.4,1480.9,1309.7,1451.7
-Chun Hsin Tseng,1502.0,1438.9,1517.9,1362.0
-Hyeon Chung,1501.7,1471.9,1532.4,1406.8
-Giles Hussey,1501.5,1438.4,1360.7,1471.2
-Cruz Hewitt,1501.1,1477.0,1360.6,1450.6
-Luka Pavlovic,1500.8,1468.4,1450.8,1485.9
-Maks Kasnikowski,1499.9,1458.1,1485.6,1500.0
-Genaro Alberto Olivieri,1499.6,1366.3,1483.0,1350.2
-Nerman Fatic,1498.9,1438.0,1472.8,1467.8
-Stefan Kozlov,1498.7,1475.8,1432.1,1449.1
-Franco Roncadelli,1498.2,1367.5,1487.1,1406.0
-Lucas Poullain,1497.9,1473.2,1326.8,1449.0
-Oleksandr Ovcharenko,1494.3,1489.8,1368.0,1447.2
-Federico Agustin Gomez,1492.9,1427.7,1477.6,1422.4
-Remy Bertola,1489.5,1434.6,1438.7,1487.3
-Norbert Gombos,1489.4,1454.4,1481.0,1426.2
-Juan Pablo Varillas,1489.3,1376.0,1476.3,1372.7
-Dhakshineswar Suresh,1487.3,1453.4,1353.6,1443.6
-Felix Gill,1485.3,1462.9,1447.7,1405.3
-Stefan Dostanic,1484.3,1491.0,1398.9,1442.1
-Max Hans Rehberg,1483.5,1466.4,1425.7,1374.7
+Felipe Meligeni Alves,1526.9,1417.6,1527.2,1497.8
+Tomas Barrios Vera,1526.1,1510.5,1493.6,1517.4
+Rodrigo Pacheco Mendez,1524.2,1518.9,1448.7,1462.1
+Philip Henning,1523.5,1501.9,1416.7,1511.8
+Matteo Martineau,1522.8,1514.0,1377.3,1443.6
+Daniel Milavsky,1519.4,1490.2,1352.9,1485.5
+Sumit Nagal,1518.5,1459.8,1512.4,1391.7
+Juan Carlos Prado Angelo,1517.8,1414.7,1509.5,1442.9
+August Holmgren,1517.2,1484.7,1468.4,1524.3
+Luka Pavlovic,1517.0,1488.8,1459.1,1494.0
+Timofey Skatov,1517.0,1461.7,1506.8,1499.9
+Alexis Galarneau,1516.8,1469.2,1446.6,1528.5
+Lautaro Midon,1516.6,1452.9,1503.5,1425.4
+Lui Maxted,1516.4,1500.1,1368.2,1477.8
+Stefan Kozlov,1516.0,1484.1,1470.5,1457.8
+Alejandro Moro Canas,1513.0,1486.8,1484.2,1499.0
+Henry Searle,1512.7,1425.9,1382.7,1589.8
+Gonzalo Bueno,1508.0,1362.0,1496.4,1421.9
+Alibek Kachmazov,1507.7,1484.3,1405.1,1458.2
+Daniel Rincon,1507.5,1483.3,1475.4,1364.1
+Yi Zhou,1507.5,1480.1,1324.6,1499.8
+Andre Ilagan,1506.3,1479.3,1363.1,1440.5
+Liam Broady,1504.3,1477.0,1445.8,1474.3
+Francesco Maestrelli,1504.0,1488.3,1446.3,1366.1
+Diego Dedura Palomero,1503.8,1382.3,1509.8,1414.8
+Timo Legout,1503.6,1481.1,1309.8,1451.8
+Chun Hsin Tseng,1503.6,1439.7,1519.7,1362.8
+Hyeon Chung,1501.6,1471.8,1532.3,1406.7
+Genaro Alberto Olivieri,1501.4,1367.2,1484.9,1351.1
+Cruz Hewitt,1499.7,1475.5,1359.9,1449.9
+Igor Ribeiro Marcondes,1499.6,1435.7,1504.1,1419.3
+Franco Roncadelli,1499.5,1368.1,1488.1,1406.7
+Lucas Poullain,1498.1,1474.1,1326.4,1449.1
+Nerman Fatic,1497.5,1437.3,1471.8,1467.1
+Maks Kasnikowski,1497.3,1457.2,1478.2,1498.6
+Oleksandr Ovcharenko,1494.9,1490.1,1368.3,1447.5
+Remy Bertola,1489.9,1435.2,1443.6,1487.4
+Ugo Blanchet,1489.7,1480.1,1419.5,1388.6
+Juan Pablo Varillas,1489.4,1376.1,1476.4,1372.8
+Norbert Gombos,1489.2,1454.1,1480.9,1426.1
+Dhakshineswar Suresh,1487.3,1453.4,1353.7,1443.7
+Felix Gill,1486.1,1456.3,1460.8,1405.7
+Max Hans Rehberg,1484.0,1466.8,1426.3,1374.9
+Stefan Dostanic,1483.7,1490.7,1398.1,1441.8
 Luis Carlos Alvarez,1482.8,1477.7,1380.5,1441.4
-Omar Jasika,1482.7,1459.6,1338.3,1335.9
-Rio Noguchi,1482.2,1463.7,1283.0,1336.2
-Henry Bernet,1481.8,1425.1,1437.5,1440.9
-Benjamin Hassan,1480.0,1439.1,1457.3,1436.7
-Federico Coria,1479.9,1414.5,1464.4,1366.6
-Hugo Grenier,1479.4,1446.0,1375.8,1414.3
-Joel Schwaerzler,1478.6,1433.2,1439.5,1421.5
-Li Tu,1478.5,1459.0,1365.7,1511.7
-Jonas Forejtek,1476.7,1395.7,1443.9,1421.3
-Aziz Dougaz,1475.9,1457.0,1408.0,1391.6
-Alejo Sanchez Quilez,1475.7,1429.9,1420.5,1437.8
-Colton Smith,1475.4,1436.6,1425.0,1493.0
-Charles Broom,1474.8,1453.0,1318.1,1418.9
-Elias Ymer,1474.5,1436.5,1455.3,1467.8
-Spencer Johnson,1473.6,1445.6,1346.8,1436.8
-Yu Hsiou Hsu,1473.4,1446.8,1399.2,1348.0
-Henri Squire,1472.4,1420.7,1454.7,1340.4
-Daniel Elahi Galan,1470.3,1467.2,1433.0,1462.1
-Valerio Aboian,1470.0,1294.9,1456.6,1435.0
-Gijs Brouwer,1469.5,1444.7,1406.3,1457.1
-Gauthier Onclin,1468.3,1443.5,1444.2,1455.2
-Daniel Masur,1468.3,1439.7,1424.3,1429.7
-Duncan Chan,1468.0,1429.3,1344.0,1434.0
-Harry Wendelken,1467.9,1451.3,1307.3,1414.4
-Matisse Bobichon,1466.5,1444.9,1343.2,1433.2
-Stefano Napolitano,1465.6,1421.2,1455.2,1437.7
-Alex Barrena,1465.4,1300.8,1448.9,1404.3
-Tuncay Duran,1464.2,1447.8,1327.0,1432.1
-Enrico Dalla Valle,1463.9,1386.1,1440.3,1432.0
-Mitchell Krueger,1463.3,1433.6,1428.4,1424.9
+Rio Noguchi,1481.8,1463.3,1282.8,1335.9
+Benjamin Hassan,1481.7,1441.1,1457.8,1437.6
+Henry Bernet,1481.6,1424.6,1437.7,1440.8
+Omar Jasika,1479.8,1456.4,1336.9,1334.5
+Federico Coria,1479.8,1414.1,1464.4,1366.5
+Li Tu,1479.4,1459.0,1367.6,1512.2
+Hugo Grenier,1479.1,1445.6,1375.7,1414.1
+Joel Schwaerzler,1478.0,1432.9,1439.5,1421.3
+Elias Ymer,1477.3,1439.3,1456.8,1469.2
+Yu Hsiou Hsu,1476.5,1449.8,1400.4,1349.5
+Jonas Forejtek,1476.2,1395.4,1444.7,1421.1
+Aziz Dougaz,1476.1,1457.0,1410.7,1391.7
+Colton Smith,1475.8,1437.1,1425.2,1493.1
+Alejo Sanchez Quilez,1475.1,1433.8,1419.8,1437.5
+Spencer Johnson,1474.7,1447.4,1347.3,1437.3
+Carlo Alberto Caniato,1473.7,1398.2,1461.5,1436.9
+Facundo Mena,1471.5,1349.7,1462.2,1400.5
+Charles Broom,1471.4,1449.0,1315.8,1417.2
+Daniel Elahi Galan,1471.3,1467.6,1433.5,1462.6
+Henri Squire,1470.6,1419.8,1452.7,1339.5
+Yanki Erel,1469.7,1451.4,1321.1,1417.5
+Gijs Brouwer,1469.0,1444.5,1404.8,1456.8
+Daniel Masur,1468.0,1439.4,1424.2,1429.5
+Gauthier Onclin,1467.5,1442.7,1443.3,1454.9
+Giles Hussey,1467.1,1407.9,1343.6,1454.0
+Enrico Dalla Valle,1466.6,1387.4,1442.0,1433.3
+Matisse Bobichon,1466.2,1444.5,1343.1,1433.1
+Stefano Napolitano,1465.9,1421.4,1455.5,1437.9
+Alex Barrena,1465.7,1301.0,1449.2,1404.5
+Nicolas Kicker,1464.6,1415.9,1441.6,1381.8
+Harry Wendelken,1464.2,1447.5,1305.2,1412.6
+Mitchell Krueger,1464.1,1434.6,1428.2,1425.2
 Yasutaka Uchiyama,1463.0,1430.9,1347.6,1417.4
-Oliver Crawford,1461.9,1446.3,1382.1,1450.2
-Max Houkes,1461.0,1294.5,1453.0,1367.1
-Joaquin  Aguilar Cardozo,1459.3,1391.4,1451.3,1479.7
-Thomas Faurel,1455.9,1429.4,1387.7,1427.9
-Facundo Mena,1455.7,1341.7,1445.3,1392.6
-Pedro Vives Marcos,1454.9,1413.5,1388.8,1427.4
-Pol Martin Tiffon,1454.7,1472.1,1413.6,1408.6
-Cezar Cretu,1453.3,1375.4,1468.1,1426.7
-Murphy Cassone,1453.2,1424.2,1330.7,1391.5
-Moez Echargui,1452.2,1422.6,1360.5,1437.4
-Oriol Roca Batalla,1449.9,1379.9,1426.5,1386.1
-Hayato Matsuoka,1449.2,1423.7,1334.6,1407.1
-Calvin Hemery,1449.1,1401.3,1435.3,1376.7
-Buvaysar Gadamauri,1448.3,1411.1,1411.8,1424.2
-Hamish Stewart,1448.1,1412.3,1334.0,1451.7
-Frederico Ferreira Silva,1448.0,1463.5,1392.5,1422.4
-Hynek Barton,1444.9,1406.7,1439.8,1422.4
-Dimitar Kuzmanov,1444.8,1422.2,1410.1,1417.2
-Nick Hardt,1443.6,1398.9,1431.6,1423.5
-Lorenzo Giustino,1443.4,1406.1,1415.5,1317.8
-Martin Krumich,1442.8,1344.5,1425.0,1421.4
-Nicolas Kicker,1442.3,1374.0,1430.5,1370.6
-Kasidit Samrej,1441.9,1417.7,1435.1,1470.9
-Zdenek Kolar,1441.7,1396.1,1419.6,1397.2
-Svyatoslav Gulin,1441.6,1367.2,1433.6,1420.8
-Massimo Giunta,1441.0,1346.6,1393.0,1420.5
-Samuele Pieri,1439.6,1318.6,1430.7,1419.8
-Braden Shick,1439.2,1413.6,1346.5,1399.0
+Matthew William Donald,1462.5,1390.6,1446.7,1431.3
+Oliver Crawford,1461.2,1445.5,1381.5,1449.8
+Max Houkes,1461.1,1294.6,1453.1,1367.2
+Joaquin  Aguilar Cardozo,1459.8,1391.7,1451.8,1479.9
+Pedro Vives Marcos,1454.8,1413.4,1388.6,1427.4
+Murphy Cassone,1454.5,1424.4,1331.4,1392.1
+Pol Martin Tiffon,1454.2,1471.8,1413.1,1408.3
+Cezar Cretu,1452.5,1374.7,1467.2,1426.2
+Moez Echargui,1451.6,1421.9,1361.1,1437.1
+Oriol Roca Batalla,1450.2,1380.1,1427.1,1386.3
+Buvaysar Gadamauri,1448.6,1410.3,1413.1,1424.3
+Carlos Maria Zarate,1448.4,1390.3,1420.9,1424.2
+Frederico Ferreira Silva,1448.2,1463.6,1392.6,1422.5
+Duncan Chan,1448.1,1406.3,1334.1,1424.1
+Martin Krumich,1448.0,1347.1,1429.0,1424.0
+Tuncay Duran,1447.1,1425.4,1318.4,1423.5
+Dimitar Kuzmanov,1445.0,1422.3,1410.5,1417.4
+Nick Hardt,1443.8,1399.0,1431.6,1423.6
+Zdenek Kolar,1442.4,1396.4,1420.8,1397.6
+Kasidit Samrej,1441.5,1417.3,1434.9,1470.8
+Massimo Giunta,1440.5,1345.9,1391.7,1420.3
+Braden Shick,1440.4,1415.1,1347.1,1399.6
+Samuele Pieri,1440.3,1318.8,1431.0,1420.1
 Paul Inchauspe,1439.0,1421.7,1329.5,1419.5
-Radu Albot,1438.2,1415.0,1429.5,1488.0
-Fajing Sun,1437.7,1414.1,1249.3,1397.8
-Duje Ajdukovic,1435.2,1418.5,1419.8,1331.5
-Marc Polmans,1434.9,1399.8,1393.0,1455.2
-Dali Blanch,1433.2,1306.5,1414.9,1416.6
-Jack Kennedy,1432.5,1356.4,1481.7,1416.3
-Masamichi Imamura,1432.1,1398.8,1326.1,1416.1
-Keegan Rice,1429.9,1408.2,1324.9,1414.9
-Javier Barranco Cosano,1429.4,1384.9,1411.3,1418.7
-Jamie Mackenzie,1429.4,1331.4,1429.1,1375.0
-Jay Clarke,1428.8,1395.8,1391.0,1331.2
-Radu Mihai Papoe,1428.2,1325.4,1433.5,1414.1
-Marko Topo,1428.0,1424.5,1390.9,1423.2
-Yuta Shimizu,1428.0,1394.3,1300.0,1420.6
-Philip Sekulic,1427.7,1402.3,1292.6,1375.7
+Hayato Matsuoka,1438.8,1413.2,1329.4,1401.9
+Hamish Stewart,1437.8,1401.6,1328.9,1446.6
+Lorenzo Giustino,1435.3,1396.1,1412.9,1313.7
+Marc Polmans,1434.5,1399.6,1392.4,1455.0
+Yuta Shimizu,1434.0,1400.4,1303.0,1423.6
+Calvin Hemery,1433.9,1384.3,1427.5,1369.1
+Radu Albot,1433.6,1409.7,1427.0,1485.7
+Jie Cui,1433.5,1408.1,1268.9,1416.7
+Dali Blanch,1433.3,1306.6,1414.7,1416.6
+Keegan Rice,1433.0,1411.2,1326.5,1416.5
+Jack Kennedy,1433.0,1356.6,1482.3,1416.5
+Ryan Peniston,1432.9,1398.3,1352.4,1435.9
+Johannus Monday,1432.5,1406.9,1326.3,1393.3
+Duje Ajdukovic,1431.0,1416.4,1414.4,1329.4
+Marko Topo,1430.8,1425.9,1393.8,1424.6
+Jamie Mackenzie,1428.8,1331.1,1428.7,1374.7
+Daniil Ostapenkov,1428.6,1391.4,1481.2,1464.3
+Jay Clarke,1428.1,1394.8,1391.4,1330.9
+Philip Sekulic,1427.5,1401.9,1292.5,1375.6
+Anton Matusevich,1426.1,1392.0,1366.4,1372.6
 Andrea Collarini,1426.0,1322.1,1410.9,1333.4
-Quinn Vandecasteele,1425.9,1408.2,1322.9,1373.4
-James Trotter,1425.9,1397.3,1362.2,1390.7
-Daniil Ostapenkov,1425.5,1388.1,1479.7,1462.8
-Yanaki Milev,1425.4,1375.7,1425.4,1462.7
-Jie Cui,1424.2,1399.4,1264.3,1412.1
-David Jorda Sanchis,1424.2,1339.5,1447.3,1373.2
-Anton Matusevich,1423.4,1389.1,1365.2,1371.2
-Johannus Monday,1422.7,1393.4,1321.3,1388.4
-Tommaso Compagnucci,1422.4,1267.7,1406.7,1411.2
-Laurent Lokoli,1422.0,1376.0,1422.7,1444.4
-Luis Guto Miguel,1419.3,1396.9,1380.8,1409.6
-Gianluca Cadenasso,1418.8,1282.2,1447.1,1378.9
-Paul Jubb,1417.2,1385.3,1333.7,1444.5
-Mathys Erhard,1415.9,1387.3,1373.9,1408.0
-Raul Brancaccio,1415.2,1351.9,1409.4,1356.7
-Andrej Martin,1414.2,1336.2,1393.3,1319.4
-Carlos Maria Zarate,1412.5,1318.5,1402.8,1406.3
-Eliakim Coulibaly,1412.3,1406.8,1349.9,1406.1
-Justin Engel,1411.4,1410.5,1317.8,1434.8
+Quinn Vandecasteele,1425.7,1407.9,1322.9,1373.4
+James Trotter,1425.7,1397.0,1362.1,1390.6
+David Jorda Sanchis,1423.6,1338.9,1447.2,1372.9
+Tommaso Compagnucci,1422.5,1267.8,1406.7,1411.3
+Masamichi Imamura,1422.0,1389.7,1321.0,1411.0
+Javier Barranco Cosano,1421.2,1377.2,1407.3,1414.6
+Luis Guto Miguel,1419.4,1397.2,1380.9,1409.7
+Fajing Sun,1416.8,1392.5,1238.8,1387.3
+Mathys Erhard,1416.8,1387.7,1374.9,1408.4
+Raul Brancaccio,1415.8,1352.2,1409.7,1357.0
+Gianluca Cadenasso,1415.2,1280.4,1441.5,1377.1
+Hynek Barton,1415.1,1371.3,1424.7,1407.5
+Eliakim Coulibaly,1412.0,1406.6,1349.8,1406.0
+Yanaki Milev,1411.8,1358.7,1418.6,1455.9
+Justin Engel,1411.4,1410.5,1317.7,1434.7
+Laurent Lokoli,1410.7,1369.8,1406.3,1438.7
+Adrian Andreev,1408.8,1362.0,1398.7,1344.4
 Tibo Colson,1408.7,1351.6,1352.5,1404.3
-Adrian Andreev,1408.5,1361.9,1398.6,1344.3
-Beibit Zhukayev,1408.3,1356.3,1355.0,1486.2
-Ivan Gakhov,1404.5,1373.8,1359.8,1373.8
-Carlos Sanchez Jover,1404.0,1272.3,1386.2,1402.0
-Trevor Svajda,1403.5,1373.6,1311.8,1401.8
-Petr Bar Biryukov,1403.2,1396.7,1319.7,1361.7
-Mili Poljicak,1403.2,1257.3,1417.0,1365.8
-Alan Magadan,1402.7,1391.6,1362.4,1401.4
-Akira Santillan,1402.7,1383.8,1334.9,1360.0
-Alexander Donski,1402.3,1435.4,1324.4,1451.2
-Andrej Nedic,1399.5,1378.2,1378.5,1449.8
-Eduardo Ribeiro,1398.2,1277.6,1385.2,1399.1
-Ryan Seggerman,1397.8,1329.4,1430.2,1398.9
-Eero Vasa,1396.0,1352.8,1374.8,1448.0
-Justin Boulais,1395.6,1370.2,1307.8,1397.8
-Juan Cruz Martin Manzano,1395.3,1287.8,1417.6,1397.6
-Gilles Arnaud Bailly,1395.0,1405.3,1348.4,1403.4
-Petr Nesterov,1393.2,1368.1,1384.4,1396.6
-Yanki Erel,1393.0,1376.6,1282.7,1379.2
-Ryan Peniston,1392.8,1352.7,1332.4,1415.8
-Matias Soto,1392.6,1308.2,1378.0,1396.3
-Alex Martinez,1391.9,1335.5,1396.6,1395.9
-Juan Bautista Torres,1391.0,1297.6,1373.0,1395.5
-Blake Ellis,1390.8,1367.1,1305.4,1395.4
-Miguel Damas,1389.5,1324.5,1362.7,1394.8
-Pedro Boscardin Dias,1389.3,1227.0,1370.5,1376.5
-Federico Bondioli,1387.2,1273.0,1394.6,1354.8
-Petr Brunclik,1387.0,1389.9,1329.4,1393.5
-Filippo Romano,1385.9,1363.5,1389.9,1386.0
-Rudolf Molleker,1385.9,1340.3,1377.2,1362.2
-James Mccabe,1385.8,1344.9,1251.5,1427.3
-Miguel Tobon,1385.8,1323.8,1379.0,1403.8
-Lui Maxted,1385.6,1359.4,1302.8,1412.4
-Christian Langmo,1385.0,1364.8,1195.5,1392.5
-Luca Potenza,1384.7,1360.1,1323.5,1392.3
-Sandro Kopp,1384.1,1278.8,1374.3,1392.0
-Alastair Gray,1380.1,1346.9,1300.0,1391.5
-Lucas Andrade Da Silva,1379.6,1362.6,1323.0,1389.8
-Erik Arutiunian,1379.5,1357.7,1423.7,1439.8
-Jacopo Vasami,1376.8,1234.3,1371.0,1388.4
-Tung Lin Wu,1375.1,1344.9,1405.6,1347.0
-Andres Martin,1374.5,1355.6,1324.8,1437.2
-Georgii Kravchenko,1371.4,1323.7,1338.0,1385.7
-Francesco Forti,1371.0,1282.4,1366.7,1385.5
-Keegan Smith,1370.6,1333.0,1341.2,1382.2
-Max Schoenhaus,1370.4,1294.8,1408.1,1334.3
-Stefan Palosi,1368.3,1294.1,1351.1,1384.1
-Naoya Honda,1367.8,1351.1,1267.2,1383.9
-Andres Santamarta Roig,1366.4,1288.5,1349.7,1383.2
-Olle Wallin,1365.3,1305.3,1349.6,1382.6
-Hernan Casanova,1364.5,1248.5,1351.3,1351.4
-Ioannis Xilas,1362.4,1348.5,1353.8,1431.2
-Santiago Fa Rodriguez Taverna,1360.7,1301.1,1349.0,1367.1
-Antoine Ghibaudo,1360.6,1320.6,1368.6,1376.3
-Daniel Michalski,1359.4,1348.9,1335.2,1429.7
-Ozan Baris,1358.8,1327.3,1279.7,1379.4
-Patrick Maloney,1358.1,1320.3,1340.7,1360.5
-Marek Gengel,1357.3,1332.0,1226.8,1338.2
-Izan Almazan Valiente,1355.9,1294.6,1332.7,1377.9
-Ivan Marrero Curbelo,1355.8,1305.9,1354.4,1377.9
-Alex Rybakov,1354.4,1318.6,1311.8,1398.3
-Johan Nikles,1354.2,1290.8,1341.3,1377.1
-Ognjen Milic,1353.9,1357.1,1305.7,1427.0
-Mika Petkovic,1353.8,1306.1,1301.2,1376.9
-Karim Bennani,1352.6,1341.2,1315.5,1376.3
-Khumoun Sultanov,1351.3,1336.9,1256.9,1386.4
+Beibit Zhukayev,1407.9,1355.8,1354.8,1486.0
+Milos Karol,1407.7,1351.1,1382.9,1403.9
+Andrej Martin,1407.5,1327.6,1390.3,1316.1
+Mili Poljicak,1406.2,1258.9,1419.4,1367.3
+Ivan Gakhov,1404.5,1373.8,1359.9,1373.8
+Carlos Sanchez Jover,1404.2,1272.4,1386.4,1402.1
+Trevor Svajda,1403.6,1373.7,1311.8,1401.8
+Keegan Smith,1403.4,1366.2,1357.9,1398.6
+Ioannis Xilas,1403.3,1386.7,1381.3,1451.6
+Andrej Nedic,1402.9,1379.9,1380.2,1451.4
+Alexander Donski,1402.4,1435.5,1324.4,1451.2
+Filippo Romano,1400.5,1398.9,1395.3,1393.2
+Eduardo Ribeiro,1398.5,1277.7,1385.3,1399.3
+Alan Magadan,1398.2,1388.9,1364.3,1399.1
+Ryan Seggerman,1397.8,1329.4,1430.3,1398.9
+Akira Santillan,1396.6,1377.2,1331.5,1357.0
+Justin Boulais,1396.0,1370.8,1308.0,1398.0
+Eero Vasa,1394.5,1351.8,1372.9,1447.3
+Petr Nesterov,1394.3,1370.0,1384.5,1397.2
+Juan Bautista Torres,1393.6,1298.8,1374.8,1396.8
+Gilles Arnaud Bailly,1392.0,1403.5,1344.0,1401.9
+Alex Martinez,1391.7,1335.4,1396.6,1395.8
+Blake Ellis,1390.3,1366.6,1305.1,1395.1
+Miguel Damas,1389.6,1324.5,1362.8,1394.8
+Pedro Boscardin Dias,1389.3,1226.9,1370.5,1376.5
+Christian Langmo,1386.5,1366.6,1196.4,1393.3
+Miguel Tobon,1385.6,1323.7,1378.4,1403.7
+Luca Potenza,1385.0,1360.3,1323.9,1392.5
+Sandro Kopp,1385.0,1279.2,1374.4,1392.5
+Rudolf Molleker,1384.7,1339.7,1375.6,1361.7
+Matias Soto,1384.1,1303.4,1373.9,1392.1
+Federico Bondioli,1383.2,1270.1,1389.9,1352.8
+Radu Mihai Papoe,1382.9,1273.5,1412.7,1391.5
+Paul Jubb,1381.5,1348.2,1315.9,1426.7
+Juan Cruz Martin Manzano,1380.2,1272.6,1411.6,1390.1
+Alastair Gray,1380.0,1347.1,1300.0,1391.5
+Erik Arutiunian,1379.7,1357.9,1423.8,1439.8
+James Mccabe,1379.1,1337.7,1248.2,1424.0
+Karim Bennani,1376.6,1361.8,1326.5,1388.3
+Tung Lin Wu,1375.1,1344.9,1405.6,1346.9
+Petr Bar Biryukov,1373.6,1363.9,1305.0,1346.9
+Petr Brunclik,1370.4,1369.1,1320.6,1385.2
+Max Schoenhaus,1369.8,1294.0,1407.9,1334.0
+Geoffrey Blancaneaux,1369.1,1379.1,1336.2,1312.5
+Stefan Palosi,1368.4,1294.2,1351.2,1384.2
+Francesco Forti,1367.5,1280.5,1363.4,1383.8
+Naoya Honda,1367.3,1350.5,1267.0,1383.6
+Olle Wallin,1366.4,1305.9,1350.7,1383.2
+Hernan Casanova,1364.6,1248.6,1351.5,1351.5
+Andres Santamarta Roig,1364.2,1287.2,1346.9,1382.1
+Alexander Vasilev,1360.6,1330.7,1299.6,1380.3
+Daniel Michalski,1360.5,1349.7,1336.0,1430.2
+Santiago Fa Rodriguez Taverna,1360.5,1301.0,1348.9,1367.0
+Antoine Ghibaudo,1360.3,1320.4,1366.9,1376.1
+Ozan Baris,1358.6,1327.8,1279.6,1379.3
+Patrick Maloney,1358.5,1321.0,1340.9,1360.8
+Ognjen Milic,1355.9,1359.4,1306.8,1428.0
+Izan Almazan Valiente,1355.8,1294.5,1334.3,1377.9
+Benito Sanchez Martinez,1354.4,1307.5,1332.0,1365.3
+Andres Martin,1354.1,1333.1,1314.6,1427.1
+Alex Rybakov,1354.1,1318.3,1311.7,1398.2
 Bor Artnak,1351.2,1331.4,1366.7,1425.6
-Florent Bax,1348.2,1320.4,1337.1,1351.5
-Carl Emil Overbeck,1346.9,1320.2,1283.4,1373.4
+Khumoun Sultanov,1350.9,1336.7,1256.4,1386.2
+Johan Alexander Rodriguez Rodriguez,1350.1,1354.0,1311.3,1375.1
+Carl Emil Overbeck,1348.4,1321.9,1284.2,1374.2
+Filip Cristian Jianu,1347.8,1285.8,1319.5,1326.7
+Jacopo Vasami,1347.8,1209.4,1358.5,1373.9
+Florent Bax,1347.4,1319.9,1336.7,1351.2
 Mert Alkaya,1346.5,1320.6,1317.7,1380.1
-Filip Cristian Jianu,1346.5,1285.1,1318.6,1326.1
-Semen Pankin,1346.3,1329.1,1283.2,1373.2
-Luciano Emanuel Ambrogi,1345.9,1261.6,1343.8,1373.0
-Dan Added,1343.5,1324.0,1248.1,1337.7
-Robin Bertrand,1342.4,1331.9,1232.3,1371.2
-Gerard Campana Lee,1342.3,1319.1,1304.7,1371.1
-Gabriele Piraino,1340.5,1245.2,1324.5,1370.2
-Hiroki Moriya,1339.2,1309.6,1248.0,1346.8
-Gabriel Ghetu,1338.3,1389.1,1202.5,1369.1
-Juan Pablo Ficovich,1338.3,1317.7,1342.2,1326.5
-Geoffrey Blancaneaux,1337.0,1343.9,1320.2,1296.5
-Oleksii Krutykh,1334.4,1324.2,1324.7,1334.8
-Yaroslav Demin,1333.9,1323.2,1232.6,1367.0
-Kaichi Uchida,1331.9,1307.7,1287.3,1334.6
+Robin Catry,1345.8,1336.4,1228.4,1349.5
+Georgii Kravchenko,1345.3,1294.4,1324.9,1372.7
+Dan Added,1343.5,1324.0,1248.2,1337.6
+Gonzalo Villanueva,1343.2,1302.2,1317.1,1371.6
+Gerard Campana Lee,1342.6,1319.3,1306.6,1371.3
+Robin Bertrand,1342.5,1332.2,1232.4,1371.3
+Gabriele Piraino,1342.4,1246.2,1327.4,1371.2
+Johan Nikles,1341.4,1284.4,1324.7,1370.7
+Hiroki Moriya,1339.0,1309.4,1247.9,1346.7
+Oleksii Krutykh,1337.1,1323.9,1326.1,1336.2
+Semen Pankin,1336.8,1318.2,1278.4,1368.4
+Lucas Andrade Da Silva,1336.4,1341.1,1279.2,1368.2
+Juan Pablo Ficovich,1334.5,1315.6,1337.7,1324.6
+Peter Makk,1332.6,1321.6,1250.5,1366.3
 Corentin Denolly,1331.3,1271.4,1292.5,1352.3
+Kaichi Uchida,1331.2,1307.1,1286.9,1334.2
+Marek Gengel,1331.0,1306.5,1213.7,1325.1
 Conner Huertas Del Pino,1329.2,1307.1,1310.7,1364.6
-Federico Arnaboldi,1326.8,1299.3,1293.5,1332.9
-Oleg Prihodko,1325.8,1355.9,1257.8,1362.9
-Denis Yevseyev,1324.5,1330.6,1296.5,1372.1
-Luca Staeheli,1324.3,1285.0,1300.7,1362.2
-Cannon Kingsley,1322.6,1322.0,1252.6,1361.3
-Arthur Weber,1321.1,1292.3,1270.6,1360.6
-Michael Geerts,1321.0,1313.6,1277.5,1304.2
-Alexander Vasilev,1320.5,1270.2,1277.3,1360.2
-Tiago Pereira,1319.0,1272.0,1306.5,1325.6
-Gonzalo Villanueva,1318.3,1244.7,1303.8,1359.2
-Ergi Kirkin,1318.1,1302.3,1296.0,1346.1
-Franco Agamenone,1317.8,1278.6,1294.9,1287.9
-Enzo Aguiard,1317.7,1299.4,1268.8,1358.8
-Olukayode Alafia Damina Ayeni,1317.4,1311.2,1209.8,1315.0
-Murkel Alejandro Dellien Velasco,1311.8,1323.8,1300.9,1334.8
-Iliyan Radulov,1309.8,1243.2,1309.4,1354.9
-Edward Winter,1308.4,1278.4,1264.2,1381.7
-Gabi Adrian Boitan,1307.2,1274.4,1320.2,1403.6
+Franco Agamenone,1326.9,1283.1,1307.3,1292.4
+Luca Staeheli,1324.5,1284.9,1300.7,1362.2
+Ivan Ivanov,1321.5,1327.6,1194.0,1356.7
+Mika Petkovic,1320.6,1266.8,1286.1,1360.3
+Viktor Durasovic,1319.8,1316.8,1263.1,1303.6
+Melios Efstathiou,1319.8,1300.3,1417.1,1409.9
+Michael Geerts,1319.7,1305.1,1276.9,1303.5
+Tiago Pereira,1319.0,1272.0,1306.6,1325.7
+Ergi Kirkin,1317.4,1301.9,1294.9,1345.8
+Enzo Aguiard,1317.0,1298.6,1268.5,1358.5
+Luciano Emanuel Ambrogi,1315.9,1246.7,1310.9,1358.0
+Lucio Ratti,1314.8,1295.6,1287.7,1357.4
+Kenta Miyoshi,1314.0,1292.4,1267.0,1357.0
+Iliyan Radulov,1313.0,1244.8,1313.6,1356.5
+Filip Jeff Planinsek,1312.7,1268.1,1324.1,1344.7
+Murkel Alejandro Dellien Velasco,1311.2,1323.5,1298.6,1334.5
+Sergey Fomin,1311.0,1275.6,1335.2,1355.5
+Ivan Marrero Curbelo,1310.7,1262.9,1331.8,1355.4
+Oleg Prihodko,1309.4,1329.9,1249.7,1354.7
+Edward Winter,1309.3,1279.5,1264.7,1382.2
+Denis Yevseyev,1308.9,1312.4,1288.8,1364.3
+Federico Arnaboldi,1308.3,1275.3,1284.1,1323.6
 Sasi Kumar Mukund,1305.7,1281.1,1241.0,1316.2
-Kenta Miyoshi,1305.3,1284.0,1262.6,1352.6
-Tiago Torres,1302.7,1281.4,1275.8,1351.4
-Dan Martin,1302.0,1260.3,1269.1,1323.2
-Daniel Dutra Da Silva,1300.4,1228.9,1275.7,1336.3
-Alvaro Guillen Meza,1300.3,1162.3,1285.7,1330.1
-Viktor Durasovic,1299.3,1296.0,1252.8,1293.3
-Maximus Jones,1298.1,1272.7,1291.5,1349.1
-Niels Visker,1297.7,1290.4,1272.4,1324.9
-Jelle Sels,1297.1,1310.7,1274.9,1244.8
-Tyler Zink,1297.0,1268.4,1256.6,1334.5
-Garrett Johns,1296.0,1290.5,1256.6,1346.8
-Manas Dhamne,1292.2,1268.3,1305.9,1396.1
-Maxime Chazal,1289.6,1236.3,1257.6,1344.8
-Lucio Ratti,1288.6,1252.4,1274.2,1344.3
-Blaise Bicknell,1286.9,1262.7,1274.2,1393.4
-Juan Alejandro Hernandez Serrano,1285.2,1271.1,1240.2,1342.6
-Federico Iannaccone,1284.8,1254.6,1274.1,1342.4
-Ryan Nijboer,1281.7,1227.7,1267.6,1340.9
-Robert Strombachs,1280.4,1280.1,1227.1,1340.2
-Moerani Bouzige,1279.5,1249.5,1249.7,1339.7
-Florian Broska,1278.7,1236.2,1285.6,1339.3
-Niels Mcdonald,1275.3,1192.3,1291.1,1337.6
-Max Wiskandt,1272.5,1227.5,1281.0,1309.0
-Raphael Perot,1271.7,1255.5,1236.4,1335.9
-Vadym Ursu,1271.3,1250.7,1191.8,1314.6
-Alexandr Binda,1266.4,1229.5,1292.0,1333.2
-Patrick Zahraj,1262.9,1279.0,1194.8,1326.7
-Amit Vales,1260.6,1273.6,1335.7,1376.1
-Lorenzo Carboni,1259.3,1254.8,1195.5,1329.7
+Cannon Kingsley,1304.7,1301.6,1243.6,1352.3
+Max Wiskandt,1304.7,1271.4,1296.5,1325.1
+Yaroslav Demin,1303.9,1290.7,1217.6,1351.9
+Tiago Torres,1302.8,1281.4,1275.8,1351.4
+Arthur Weber,1302.7,1274.8,1261.4,1351.4
+Dan Martin,1302.0,1260.3,1269.2,1323.2
+Gabriel Ghetu,1301.5,1343.5,1184.1,1350.7
+Jelle Sels,1301.0,1314.0,1276.7,1246.8
+Maximus Jones,1298.0,1272.6,1291.5,1349.0
+Tyler Zink,1297.1,1268.5,1256.7,1334.6
+Garrett Johns,1297.0,1291.2,1256.9,1347.3
+Manas Dhamne,1291.5,1268.0,1303.8,1395.7
+Blaise Bicknell,1287.0,1262.8,1274.3,1393.5
+Olukayode Alafia Damina Ayeni,1286.3,1280.9,1194.2,1299.4
+Juan Alejandro Hernandez Serrano,1285.1,1271.0,1240.1,1342.6
+Federico Iannaccone,1284.5,1254.5,1273.8,1342.3
+Maxime Chazal,1284.3,1233.6,1250.8,1342.2
+Daniel Dutra Da Silva,1283.1,1207.2,1267.0,1327.7
+Ryan Nijboer,1281.8,1227.8,1267.6,1340.9
+Niels Mcdonald,1281.2,1197.3,1295.5,1340.6
+Florian Broska,1280.8,1237.6,1288.0,1340.4
+Robert Strombachs,1280.2,1279.8,1227.0,1340.1
+Moerani Bouzige,1279.1,1249.1,1249.6,1339.6
+Alvaro Guillen Meza,1278.2,1151.3,1263.5,1319.1
+Gabi Adrian Boitan,1277.2,1239.7,1305.1,1388.6
+Vadym Ursu,1276.3,1257.2,1194.4,1317.1
+Raphael Perot,1271.7,1255.5,1236.3,1335.8
+Kai Wehnelt,1270.3,1275.3,1216.5,1335.1
+Maxime Janvier,1265.6,1248.0,1245.0,1301.7
+Niels Visker,1262.7,1250.9,1255.0,1307.5
+Patrick Zahraj,1262.4,1278.6,1194.0,1326.4
+Amit Vales,1260.5,1273.5,1335.7,1376.0
+Lorenzo Carboni,1259.0,1254.4,1194.6,1329.5
 Arda Azkara,1257.2,1238.1,1238.6,1312.2
-Karl Poling,1252.4,1249.8,1185.8,1284.5
-Pedro Sakamoto,1251.2,1239.4,1235.6,1325.6
-Mitsuki Wei Kang Leong,1250.2,1236.3,1235.1,1289.8
-Ivan Ivanov,1248.2,1254.1,1157.2,1320.0
-Filip Peliwo,1245.2,1223.4,1257.4,1286.5
-Luca Castelnuovo,1245.1,1224.2,1197.0,1312.5
-Sergey Fomin,1244.9,1211.5,1303.2,1322.4
-San Hui Sin,1238.2,1216.4,1229.1,1319.1
-Andrew Fenty,1237.3,1208.2,1216.8,1318.6
-Pierluigi Basile,1231.7,1158.9,1231.9,1315.9
-Matthew Dellavedova,1228.2,1214.8,1177.3,1314.1
-Jake Delaney,1218.2,1195.5,1189.3,1309.1
+Pierluigi Basile,1253.8,1201.6,1242.6,1326.9
+Alexandr Binda,1252.9,1220.3,1282.9,1326.5
+Karl Poling,1252.8,1250.6,1185.9,1284.7
+Leo Raquillet,1251.9,1215.3,1258.5,1326.0
+Mitsuki Wei Kang Leong,1249.1,1235.3,1234.6,1289.2
+Filip Peliwo,1245.1,1223.2,1257.3,1286.4
+Luca Castelnuovo,1244.6,1223.6,1197.0,1312.3
+San Hui Sin,1238.3,1216.4,1229.1,1319.1
+Andrew Fenty,1237.6,1208.6,1217.0,1318.8
+Pedro Sakamoto,1230.3,1229.0,1214.6,1315.1
+Lorenzo Angelini,1225.9,1163.0,1256.5,1312.9
+Matthew Dellavedova,1223.6,1209.9,1175.0,1311.8
+Jake Delaney,1220.9,1198.4,1190.6,1310.4
 Tai Sach,1217.8,1192.9,1218.9,1308.9
-Saba Purtseladze,1217.3,1204.1,1168.2,1286.8
-Sean Cuenin,1216.7,1231.7,1188.1,1308.4
-Anton Shepp,1213.1,1191.5,1216.6,1306.6
-Constantin Bittoun Kouzmine,1209.2,1191.0,1172.3,1304.6
-Joao Eduardo Schiessl,1203.3,1174.8,1202.1,1301.6
-Benjamin Willwerth,1191.5,1165.5,1205.8,1265.2
-Rigele Te,1184.2,1151.0,1262.0,1292.1
-Kokoro Isomura,1183.8,1155.4,1201.9,1291.9
-Franco Ribero,1181.7,1200.9,1172.1,1290.9
-Samuel Heredia,1179.7,1227.0,1124.3,1289.9
-Juan Estevez,1178.0,1199.0,1165.2,1289.0
-Ignacio Monzon,1158.9,1189.5,1146.2,1279.5
-Koki Matsuda,1158.6,1129.9,1189.3,1279.3
-Lorenzo Joaquin Rodriguez,1157.1,1154.7,1147.6,1278.5
-Sidharth Rawat,1154.0,1125.2,1177.0,1277.0
-Evan Zhu,1145.7,1114.5,1187.0,1179.6
-Thiago Cigarran,1144.5,1182.2,1134.7,1272.2
-Dominik Palan,1136.1,1117.0,1156.2,1268.0
+Sean Cuenin,1217.1,1231.9,1188.5,1308.5
+Mateus Alves,1215.4,1117.5,1226.1,1307.7
+Anton Shepp,1214.7,1193.2,1217.3,1307.3
+Constantin Bittoun Kouzmine,1208.9,1191.0,1172.1,1304.5
+Joao Eduardo Schiessl,1203.3,1174.8,1202.2,1301.6
+Saba Purtseladze,1200.8,1183.2,1159.9,1278.5
+Samuel Heredia,1195.7,1235.0,1149.1,1297.8
+Benjamin Willwerth,1191.5,1165.5,1205.8,1265.3
+Paulo Andre Saraiva Dos Santos,1184.4,1212.7,1136.9,1292.2
+Ignacio Monzon,1184.4,1202.2,1172.1,1292.2
+Rigele Te,1184.1,1150.9,1262.0,1292.0
+Juan Sebastian Gomez,1183.3,1188.2,1166.7,1291.6
+Kokoro Isomura,1183.1,1154.7,1201.6,1291.6
+Franco Ribero,1181.8,1200.9,1172.1,1290.9
+Juan Estevez,1178.1,1199.1,1165.3,1289.1
+Ryan Dickerson,1168.4,1174.6,1180.7,1284.2
+Koki Matsuda,1158.9,1130.1,1189.4,1279.4
+Evan Zhu,1158.2,1130.2,1193.3,1185.9
+Lorenzo Joaquin Rodriguez,1157.1,1154.7,1147.6,1278.6
+Sidharth Rawat,1154.2,1125.3,1177.1,1277.1
+Thiago Cigarran,1144.6,1182.3,1135.0,1272.3
+Dominik Palan,1136.1,1117.1,1156.2,1268.1
 Maximo Zeitune,1133.4,1176.7,1121.6,1266.7
-Santiago De La Fuente,1124.4,1172.2,1119.8,1262.2
+Santiago De La Fuente,1124.5,1172.2,1119.8,1262.2
 Nicolas Villalon,1123.7,1171.9,1116.2,1261.9
-Paulo Andre Saraiva Dos Santos,1122.7,1153.2,1106.1,1261.4
 Karan Singh,1114.9,1073.1,1218.2,1257.4
-Bruno Fernandez,1110.5,1165.2,1099.8,1255.2
 Takuya Kumasaka,1106.6,1085.5,1163.3,1253.3
-Digvijaypratap Singh,1064.4,1041.9,1143.5,1232.2
-Aziz Ouakaa,1062.8,1069.4,1100.7,1281.4
+Bruno Fernandez,1083.8,1116.7,1086.4,1241.9
+Digvijaypratap Singh,1064.8,1042.5,1143.7,1232.4
+Aziz Ouakaa,1056.8,1058.4,1097.6,1278.4
